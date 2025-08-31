@@ -1,0 +1,41 @@
+body{
+  width: 100%;
+  height: 100%;
+}
+
+.container{
+  width: 100%;
+  height: 100%;
+  background-color: blue;
+  display: flex;
+  gap: 25px;
+}
+.outer{
+  width: 25%;
+  height: 12%;
+  border: 1px solid gray;
+  border-radius:8px;
+  display: flex;
+  justify-content: space-between;
+
+}
+.left{
+  display: flex;
+  align-items: center;
+  gap: 24px;
+
+}
+.infodiv{
+  display: flex;
+  flex-direction: column;
+}
+.icon{
+  width: 20px;
+  height: 20px;
+  background-color: beige;
+}
+.infodiv p,
+.infodiv h3{
+  margin: 0;
+  gap: 0;
+}
